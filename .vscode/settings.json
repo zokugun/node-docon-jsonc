@@ -1,0 +1,12 @@
+{
+	"files.associations": {
+		"test/fixtures/**/*.json": "jsonc",
+	},
+	"search.exclude": {
+		"package-lock.json": true,
+		"lib/**": true,
+	},
+	"taskExplorer.exclude": [
+		".husky",
+	],
+}

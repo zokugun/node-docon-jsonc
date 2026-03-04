@@ -1,0 +1,302 @@
+[
+	{
+		"kind": "comment",
+		"text": "// Place your settings in this file to overwrite the default settings",
+		"start": 0,
+		"end": 69
+	},
+	{
+		"kind": "newline",
+		"text": "\n",
+		"start": 69,
+		"end": 70
+	},
+	{
+		"kind": "punctuation",
+		"text": "{",
+		"start": 70,
+		"end": 71
+	},
+	{
+		"kind": "newline",
+		"text": "\n",
+		"start": 71,
+		"end": 72
+	},
+	{
+		"kind": "indent",
+		"text": "\t",
+		"start": 72,
+		"end": 73
+	},
+	{
+		"kind": "comment",
+		"text": "// {{{ Breadcrumbs",
+		"start": 73,
+		"end": 91
+	},
+	{
+		"kind": "newline",
+		"text": "\n",
+		"start": 91,
+		"end": 92
+	},
+	{
+		"kind": "indent",
+		"text": "\t",
+		"start": 92,
+		"end": 93
+	},
+	{
+		"kind": "string",
+		"text": "breadcrumbs.enabled",
+		"start": 93,
+		"end": 114
+	},
+	{
+		"kind": "punctuation",
+		"text": ":",
+		"start": 114,
+		"end": 115
+	},
+	{
+		"kind": "whitespace",
+		"text": " ",
+		"start": 115,
+		"end": 116
+	},
+	{
+		"kind": "boolean",
+		"text": "false",
+		"start": 116,
+		"end": 121
+	},
+	{
+		"kind": "punctuation",
+		"text": ",",
+		"start": 121,
+		"end": 122
+	},
+	{
+		"kind": "newline",
+		"text": "\n",
+		"start": 122,
+		"end": 123
+	},
+	{
+		"kind": "indent",
+		"text": "\t",
+		"start": 123,
+		"end": 124
+	},
+	{
+		"kind": "comment",
+		"text": "// }}}",
+		"start": 124,
+		"end": 130
+	},
+	{
+		"kind": "newline",
+		"text": "\n",
+		"start": 130,
+		"end": 131
+	},
+	{
+		"kind": "indent",
+		"text": "\t",
+		"start": 131,
+		"end": 132
+	},
+	{
+		"kind": "newline",
+		"text": "\n",
+		"start": 132,
+		"end": 133
+	},
+	{
+		"kind": "indent",
+		"text": "\t",
+		"start": 133,
+		"end": 134
+	},
+	{
+		"kind": "comment",
+		"text": "// {{{ DiffEditor",
+		"start": 134,
+		"end": 151
+	},
+	{
+		"kind": "newline",
+		"text": "\n",
+		"start": 151,
+		"end": 152
+	},
+	{
+		"kind": "indent",
+		"text": "\t",
+		"start": 152,
+		"end": 153
+	},
+	{
+		"kind": "string",
+		"text": "diffEditor.ignoreTrimWhitespace",
+		"start": 153,
+		"end": 186
+	},
+	{
+		"kind": "punctuation",
+		"text": ":",
+		"start": 186,
+		"end": 187
+	},
+	{
+		"kind": "whitespace",
+		"text": " ",
+		"start": 187,
+		"end": 188
+	},
+	{
+		"kind": "boolean",
+		"text": "false",
+		"start": 188,
+		"end": 193
+	},
+	{
+		"kind": "punctuation",
+		"text": ",",
+		"start": 193,
+		"end": 194
+	},
+	{
+		"kind": "newline",
+		"text": "\n",
+		"start": 194,
+		"end": 195
+	},
+	{
+		"kind": "indent",
+		"text": "\t",
+		"start": 195,
+		"end": 196
+	},
+	{
+		"kind": "comment",
+		"text": "// }}}",
+		"start": 196,
+		"end": 202
+	},
+	{
+		"kind": "newline",
+		"text": "\n",
+		"start": 202,
+		"end": 203
+	},
+	{
+		"kind": "indent",
+		"text": "\t",
+		"start": 203,
+		"end": 204
+	},
+	{
+		"kind": "newline",
+		"text": "\n",
+		"start": 204,
+		"end": 205
+	},
+	{
+		"kind": "indent",
+		"text": "\t",
+		"start": 205,
+		"end": 206
+	},
+	{
+		"kind": "comment",
+		"text": "// {{{ Search",
+		"start": 206,
+		"end": 219
+	},
+	{
+		"kind": "newline",
+		"text": "\n",
+		"start": 219,
+		"end": 220
+	},
+	{
+		"kind": "indent",
+		"text": "\t",
+		"start": 220,
+		"end": 221
+	},
+	{
+		"kind": "string",
+		"text": "search.showLineNumbers",
+		"start": 221,
+		"end": 245
+	},
+	{
+		"kind": "punctuation",
+		"text": ":",
+		"start": 245,
+		"end": 246
+	},
+	{
+		"kind": "whitespace",
+		"text": " ",
+		"start": 246,
+		"end": 247
+	},
+	{
+		"kind": "boolean",
+		"text": "true",
+		"start": 247,
+		"end": 251
+	},
+	{
+		"kind": "punctuation",
+		"text": ",",
+		"start": 251,
+		"end": 252
+	},
+	{
+		"kind": "newline",
+		"text": "\n",
+		"start": 252,
+		"end": 253
+	},
+	{
+		"kind": "indent",
+		"text": "\t",
+		"start": 253,
+		"end": 254
+	},
+	{
+		"kind": "comment",
+		"text": "// }}}",
+		"start": 254,
+		"end": 260
+	},
+	{
+		"kind": "newline",
+		"text": "\n",
+		"start": 260,
+		"end": 261
+	},
+	{
+		"kind": "punctuation",
+		"text": "}",
+		"start": 261,
+		"end": 262
+	},
+	{
+		"kind": "newline",
+		"text": "\n",
+		"start": 262,
+		"end": 263
+	},
+	{
+		"kind": "eof",
+		"text": "",
+		"start": 263,
+		"end": 263
+	}
+]

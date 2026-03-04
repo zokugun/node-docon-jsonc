@@ -1,0 +1,119 @@
+{
+	"dialect": "jsonc",
+	"root": {
+		"kind": "object",
+		"groups": [
+			{
+				"elements": [
+					{
+						"key": "a",
+						"value": {
+							"kind": "number",
+							"value": 1,
+							"raw": "1",
+							"range": {
+								"start": 25,
+								"end": 26
+							}
+						},
+						"terminated": false,
+						"range": {
+							"start": 1,
+							"end": 26
+						},
+						"leading": [
+							{
+								"kind": "newline",
+								"range": {
+									"start": 1,
+									"end": 2
+								}
+							},
+							{
+								"kind": "indent",
+								"text": "  ",
+								"range": {
+									"start": 2,
+									"end": 4
+								}
+							},
+							{
+								"kind": "comment",
+								"style": "line",
+								"text": " before key",
+								"range": {
+									"start": 4,
+									"end": 17
+								}
+							},
+							{
+								"kind": "newline",
+								"range": {
+									"start": 17,
+									"end": 18
+								}
+							},
+							{
+								"kind": "indent",
+								"text": "  ",
+								"range": {
+									"start": 18,
+									"end": 20
+								}
+							}
+						],
+						"separatorTrailing": [
+							{
+								"kind": "whitespace",
+								"text": " ",
+								"range": {
+									"start": 24,
+									"end": 25
+								}
+							}
+						],
+						"trailing": [
+							{
+								"kind": "whitespace",
+								"text": " ",
+								"range": {
+									"start": 26,
+									"end": 27
+								}
+							},
+							{
+								"kind": "comment",
+								"style": "line",
+								"text": " after value",
+								"range": {
+									"start": 27,
+									"end": 41
+								}
+							},
+							{
+								"kind": "newline",
+								"range": {
+									"start": 41,
+									"end": 42
+								}
+							}
+						]
+					}
+				]
+			}
+		],
+		"range": {
+			"start": 0,
+			"end": 44
+		},
+		"trailing": [
+			{
+				"kind": "newline",
+				"range": {
+					"start": 43,
+					"end": 44
+				}
+			}
+		]
+	}
+}

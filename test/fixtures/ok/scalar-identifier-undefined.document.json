@@ -1,0 +1,20 @@
+{
+	"dialect": "jsonc",
+	"root": {
+		"kind": "undefined",
+		"value": "__JSON__UNDEFINED__",
+		"range": {
+			"start": 0,
+			"end": 10
+		},
+		"trailing": [
+			{
+				"kind": "newline",
+				"range": {
+					"start": 9,
+					"end": 10
+				}
+			}
+		]
+	}
+}

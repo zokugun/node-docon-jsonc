@@ -1,0 +1,26 @@
+{
+	"name": "benchmark",
+	"description": "",
+	"version": "0.0.0",
+	"author": {
+		"name": "Baptiste Augrain",
+		"email": "daiyam@zokugun.org"
+	},
+	"license": "MIT",
+	"type": "module",
+	"scripts": {
+		"benchmark": "node ./benchmark.ts"
+	},
+	"dependencies": {
+		"@zokugun/docon-jsonc": "file:..",
+		"@zokugun/fs-extra-plus": "^0.3.4",
+		"@zokugun/xtry": "^0.11.0",
+		"benchmark": "^2.1.4",
+		"fast-glob": "^3.3.3",
+		"jsonc": "^2.0.0",
+		"jsonc-morph": "^0.3.1",
+		"jsonc-parser": "^3.3.1",
+		"tinybench": "^6.0.0",
+		"yyjj": "^2025.12.15"
+	}
+}

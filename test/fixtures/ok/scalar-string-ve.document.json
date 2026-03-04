@@ -1,0 +1,11 @@
+{
+	"dialect": "jsonc",
+	"root": {
+		"kind": "string",
+		"value": "hello",
+		"range": {
+			"start": 0,
+			"end": 7
+		}
+	}
+}

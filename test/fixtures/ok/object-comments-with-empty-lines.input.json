@@ -1,0 +1,21 @@
+{
+	// header 1
+	
+	// leading 1
+	"a"/* before 1 */:/* after 1 */ 1 /* inner 1 */ , // comma 1
+	// trailing 1
+	
+	// footer 1
+	
+	/*
+	 * Block
+	 */
+	
+	// header 2
+	
+	// leading 2
+	"b"/* before 2 */:/* after 2 */ 2 /* inner 2 */ , // comma 2
+	// trailing 2
+	
+	// footer 2
+}

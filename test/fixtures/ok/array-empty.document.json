@@ -1,0 +1,21 @@
+{
+	"dialect": "jsonc",
+	"root": {
+		"kind": "array",
+		"groups": [],
+		"length": 0,
+		"range": {
+			"start": 0,
+			"end": 3
+		},
+		"trailing": [
+			{
+				"kind": "newline",
+				"range": {
+					"start": 2,
+					"end": 3
+				}
+			}
+		]
+	}
+}

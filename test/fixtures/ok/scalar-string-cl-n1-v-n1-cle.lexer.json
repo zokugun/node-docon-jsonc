@@ -1,0 +1,38 @@
+[
+	{
+		"kind": "comment",
+		"text": "// leading",
+		"start": 0,
+		"end": 10
+	},
+	{
+		"kind": "newline",
+		"text": "\n",
+		"start": 10,
+		"end": 11
+	},
+	{
+		"kind": "string",
+		"text": "hello",
+		"start": 11,
+		"end": 18
+	},
+	{
+		"kind": "newline",
+		"text": "\n",
+		"start": 18,
+		"end": 19
+	},
+	{
+		"kind": "comment",
+		"text": "// trailing",
+		"start": 19,
+		"end": 30
+	},
+	{
+		"kind": "eof",
+		"text": "",
+		"start": 30,
+		"end": 30
+	}
+]

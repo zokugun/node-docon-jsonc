@@ -1,0 +1,5 @@
+{
+	"parser": {
+		"elementTrailingCommentSeparator": "empty-line"
+	}
+}

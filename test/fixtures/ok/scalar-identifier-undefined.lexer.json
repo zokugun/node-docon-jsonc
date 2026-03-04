@@ -1,0 +1,20 @@
+[
+	{
+		"kind": "identifier",
+		"text": "undefined",
+		"start": 0,
+		"end": 9
+	},
+	{
+		"kind": "newline",
+		"text": "\n",
+		"start": 9,
+		"end": 10
+	},
+	{
+		"kind": "eof",
+		"text": "",
+		"start": 10,
+		"end": 10
+	}
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "_id": "69a439f960bdc2f50524db4c",
+    "index": 0,
+    "guid": "cd31b9f0-3ef0-4ea5-a1bf-3896140045ef",
+    "isActive": false,
+    "balance": "$1,220.46",
+    "picture": "http://placehold.it/32x32",
+    "age": 30,
+    "eyeColor": "blue",
+    "name": "Stafford Emerson",
+    "gender": "male",
+    "company": "ECSTASIA",
+    "email": "staffordemerson@ecstasia.com",
+    "phone": "+1 (945) 578-3081",
+    "address": "124 Irving Place, National, North Dakota, 4409",
+    "about": "Ex aliqua deserunt veniam occaecat eu. Laboris amet officia dolore elit. Elit ullamco deserunt in Lorem aliquip nisi. Elit Lorem exercitation do officia duis id cillum do est deserunt excepteur laboris laborum elit. Nisi ipsum et nisi officia dolor deserunt duis aliquip magna velit et. Reprehenderit consectetur excepteur nisi tempor veniam fugiat mollit culpa magna est.\r\n",
+    "registered": "2018-09-14T08:05:33 -02:00",
+    "latitude": -37.467661,
+    "longitude": 124.264252,
+    "tags": [
+      "nostrud",
+      "enim",
+      "do",
+      "amet",
+      "ipsum",
+      "ullamco",
+      "ad"
+    ],
+    "friends": [
+      {
+        "id": 0,
+        "name": "Delacruz Edwards"
+      },
+      {
+        "id": 1,
+        "name": "Townsend Frederick"
+      },
+      {
+        "id": 2,
+        "name": "Loraine Brewer"
+      }
+    ],
+    "greeting": "Hello, Stafford Emerson! You have 9 unread messages.",
+    "favoriteFruit": "strawberry"
+  }
+]

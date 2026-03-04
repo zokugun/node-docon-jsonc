@@ -1,0 +1,17 @@
+{
+	"_id": "69a439f960bdc2f50524db4c",
+	"index": 0,
+	"guid": "cd31b9f0-3ef0-4ea5-a1bf-3896140045ef",
+	"isActive": false,
+	"balance": "$1,220.46",
+	"picture": "http://placehold.it/32x32",
+	"age": 30,
+	"eyeColor": "blue",
+	"name": "Stafford Emerson",
+	"gender": "male",
+	"company": "ECSTASIA",
+	"email": "staffordemerson@ecstasia.com",
+	"phone": "+1 (945) 578-3081",
+	"address": "124 Irving Place, National, North Dakota, 4409",
+	"registered": "2018-09-14T08:05:33 -02:00",
+}

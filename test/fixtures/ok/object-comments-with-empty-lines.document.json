@@ -1,0 +1,623 @@
+{
+	"dialect": "jsonc",
+	"root": {
+		"kind": "object",
+		"groups": [
+			{
+				"elements": [
+					{
+						"key": "a",
+						"value": {
+							"kind": "number",
+							"value": 1,
+							"raw": "1",
+							"range": {
+								"start": 64,
+								"end": 65
+							}
+						},
+						"terminated": true,
+						"range": {
+							"start": 17,
+							"end": 93
+						},
+						"leading": [
+							{
+								"kind": "indent",
+								"text": "\t",
+								"range": {
+									"start": 17,
+									"end": 18
+								}
+							},
+							{
+								"kind": "comment",
+								"style": "line",
+								"text": " leading 1",
+								"range": {
+									"start": 18,
+									"end": 30
+								}
+							},
+							{
+								"kind": "newline",
+								"range": {
+									"start": 30,
+									"end": 31
+								}
+							},
+							{
+								"kind": "indent",
+								"text": "\t",
+								"range": {
+									"start": 31,
+									"end": 32
+								}
+							}
+						],
+						"separatorLeading": [
+							{
+								"kind": "comment",
+								"style": "block",
+								"lines": [
+									{
+										"leading": "/*",
+										"text": " before 1 ",
+										"trailing": "*/"
+									}
+								],
+								"range": {
+									"start": 35,
+									"end": 49
+								}
+							}
+						],
+						"separatorTrailing": [
+							{
+								"kind": "comment",
+								"style": "block",
+								"lines": [
+									{
+										"leading": "/*",
+										"text": " after 1 ",
+										"trailing": "*/"
+									}
+								],
+								"range": {
+									"start": 50,
+									"end": 63
+								}
+							},
+							{
+								"kind": "whitespace",
+								"text": " ",
+								"range": {
+									"start": 63,
+									"end": 64
+								}
+							}
+						],
+						"terminator": [
+							{
+								"kind": "whitespace",
+								"text": " ",
+								"range": {
+									"start": 65,
+									"end": 66
+								}
+							},
+							{
+								"kind": "comment",
+								"style": "block",
+								"lines": [
+									{
+										"leading": "/*",
+										"text": " inner 1 ",
+										"trailing": "*/"
+									}
+								],
+								"range": {
+									"start": 66,
+									"end": 79
+								}
+							},
+							{
+								"kind": "whitespace",
+								"text": " ",
+								"range": {
+									"start": 79,
+									"end": 80
+								}
+							}
+						],
+						"trailing": [
+							{
+								"kind": "whitespace",
+								"text": " ",
+								"range": {
+									"start": 81,
+									"end": 82
+								}
+							},
+							{
+								"kind": "comment",
+								"style": "line",
+								"text": " comma 1",
+								"range": {
+									"start": 82,
+									"end": 92
+								}
+							},
+							{
+								"kind": "newline",
+								"range": {
+									"start": 92,
+									"end": 93
+								}
+							}
+						]
+					}
+				],
+				"leading": [
+					{
+						"kind": "newline",
+						"range": {
+							"start": 1,
+							"end": 2
+						}
+					},
+					{
+						"kind": "indent",
+						"text": "\t",
+						"range": {
+							"start": 2,
+							"end": 3
+						}
+					},
+					{
+						"kind": "comment",
+						"style": "line",
+						"text": " header 1",
+						"range": {
+							"start": 3,
+							"end": 14
+						}
+					},
+					{
+						"kind": "newline",
+						"range": {
+							"start": 14,
+							"end": 15
+						}
+					},
+					{
+						"kind": "indent",
+						"text": "\t",
+						"range": {
+							"start": 15,
+							"end": 16
+						}
+					},
+					{
+						"kind": "newline",
+						"range": {
+							"start": 16,
+							"end": 17
+						}
+					}
+				],
+				"trailing": [
+					{
+						"kind": "indent",
+						"text": "\t",
+						"range": {
+							"start": 93,
+							"end": 94
+						}
+					},
+					{
+						"kind": "comment",
+						"style": "line",
+						"text": " trailing 1",
+						"range": {
+							"start": 94,
+							"end": 107
+						}
+					},
+					{
+						"kind": "newline",
+						"range": {
+							"start": 107,
+							"end": 108
+						}
+					},
+					{
+						"kind": "indent",
+						"text": "\t",
+						"range": {
+							"start": 108,
+							"end": 109
+						}
+					}
+				]
+			},
+			{
+				"elements": [
+					{
+						"key": "b",
+						"value": {
+							"kind": "number",
+							"value": 2,
+							"raw": "2",
+							"range": {
+								"start": 208,
+								"end": 209
+							}
+						},
+						"terminated": true,
+						"range": {
+							"start": 161,
+							"end": 237
+						},
+						"leading": [
+							{
+								"kind": "indent",
+								"text": "\t",
+								"range": {
+									"start": 161,
+									"end": 162
+								}
+							},
+							{
+								"kind": "comment",
+								"style": "line",
+								"text": " leading 2",
+								"range": {
+									"start": 162,
+									"end": 174
+								}
+							},
+							{
+								"kind": "newline",
+								"range": {
+									"start": 174,
+									"end": 175
+								}
+							},
+							{
+								"kind": "indent",
+								"text": "\t",
+								"range": {
+									"start": 175,
+									"end": 176
+								}
+							}
+						],
+						"separatorLeading": [
+							{
+								"kind": "comment",
+								"style": "block",
+								"lines": [
+									{
+										"leading": "/*",
+										"text": " before 2 ",
+										"trailing": "*/"
+									}
+								],
+								"range": {
+									"start": 179,
+									"end": 193
+								}
+							}
+						],
+						"separatorTrailing": [
+							{
+								"kind": "comment",
+								"style": "block",
+								"lines": [
+									{
+										"leading": "/*",
+										"text": " after 2 ",
+										"trailing": "*/"
+									}
+								],
+								"range": {
+									"start": 194,
+									"end": 207
+								}
+							},
+							{
+								"kind": "whitespace",
+								"text": " ",
+								"range": {
+									"start": 207,
+									"end": 208
+								}
+							}
+						],
+						"terminator": [
+							{
+								"kind": "whitespace",
+								"text": " ",
+								"range": {
+									"start": 209,
+									"end": 210
+								}
+							},
+							{
+								"kind": "comment",
+								"style": "block",
+								"lines": [
+									{
+										"leading": "/*",
+										"text": " inner 2 ",
+										"trailing": "*/"
+									}
+								],
+								"range": {
+									"start": 210,
+									"end": 223
+								}
+							},
+							{
+								"kind": "whitespace",
+								"text": " ",
+								"range": {
+									"start": 223,
+									"end": 224
+								}
+							}
+						],
+						"trailing": [
+							{
+								"kind": "whitespace",
+								"text": " ",
+								"range": {
+									"start": 225,
+									"end": 226
+								}
+							},
+							{
+								"kind": "comment",
+								"style": "line",
+								"text": " comma 2",
+								"range": {
+									"start": 226,
+									"end": 236
+								}
+							},
+							{
+								"kind": "newline",
+								"range": {
+									"start": 236,
+									"end": 237
+								}
+							}
+						]
+					}
+				],
+				"leading": [
+					{
+						"kind": "newline",
+						"range": {
+							"start": 109,
+							"end": 110
+						}
+					},
+					{
+						"kind": "indent",
+						"text": "\t",
+						"range": {
+							"start": 110,
+							"end": 111
+						}
+					},
+					{
+						"kind": "comment",
+						"style": "line",
+						"text": " footer 1",
+						"range": {
+							"start": 111,
+							"end": 122
+						}
+					},
+					{
+						"kind": "newline",
+						"range": {
+							"start": 122,
+							"end": 123
+						}
+					},
+					{
+						"kind": "indent",
+						"text": "\t",
+						"range": {
+							"start": 123,
+							"end": 124
+						}
+					},
+					{
+						"kind": "newline",
+						"range": {
+							"start": 124,
+							"end": 125
+						}
+					},
+					{
+						"kind": "indent",
+						"text": "\t",
+						"range": {
+							"start": 125,
+							"end": 126
+						}
+					},
+					{
+						"kind": "comment",
+						"style": "block",
+						"lines": [
+							{
+								"leading": "/*",
+								"text": ""
+							},
+							{
+								"text": "\t * Block"
+							},
+							{
+								"text": "\t ",
+								"trailing": "*/"
+							}
+						],
+						"range": {
+							"start": 126,
+							"end": 143
+						}
+					},
+					{
+						"kind": "newline",
+						"range": {
+							"start": 143,
+							"end": 144
+						}
+					},
+					{
+						"kind": "indent",
+						"text": "\t",
+						"range": {
+							"start": 144,
+							"end": 145
+						}
+					},
+					{
+						"kind": "newline",
+						"range": {
+							"start": 145,
+							"end": 146
+						}
+					},
+					{
+						"kind": "indent",
+						"text": "\t",
+						"range": {
+							"start": 146,
+							"end": 147
+						}
+					},
+					{
+						"kind": "comment",
+						"style": "line",
+						"text": " header 2",
+						"range": {
+							"start": 147,
+							"end": 158
+						}
+					},
+					{
+						"kind": "newline",
+						"range": {
+							"start": 158,
+							"end": 159
+						}
+					},
+					{
+						"kind": "indent",
+						"text": "\t",
+						"range": {
+							"start": 159,
+							"end": 160
+						}
+					},
+					{
+						"kind": "newline",
+						"range": {
+							"start": 160,
+							"end": 161
+						}
+					}
+				],
+				"trailing": [
+					{
+						"kind": "indent",
+						"text": "\t",
+						"range": {
+							"start": 237,
+							"end": 238
+						}
+					},
+					{
+						"kind": "comment",
+						"style": "line",
+						"text": " trailing 2",
+						"range": {
+							"start": 238,
+							"end": 251
+						}
+					},
+					{
+						"kind": "newline",
+						"range": {
+							"start": 251,
+							"end": 252
+						}
+					},
+					{
+						"kind": "indent",
+						"text": "\t",
+						"range": {
+							"start": 252,
+							"end": 253
+						}
+					}
+				]
+			},
+			{
+				"elements": [],
+				"trailing": [
+					{
+						"kind": "newline",
+						"range": {
+							"start": 253,
+							"end": 254
+						}
+					},
+					{
+						"kind": "indent",
+						"text": "\t",
+						"range": {
+							"start": 254,
+							"end": 255
+						}
+					},
+					{
+						"kind": "comment",
+						"style": "line",
+						"text": " footer 2",
+						"range": {
+							"start": 255,
+							"end": 266
+						}
+					},
+					{
+						"kind": "newline",
+						"range": {
+							"start": 266,
+							"end": 267
+						}
+					}
+				]
+			}
+		],
+		"range": {
+			"start": 0,
+			"end": 269
+		},
+		"trailing": [
+			{
+				"kind": "newline",
+				"range": {
+					"start": 268,
+					"end": 269
+				}
+			}
+		]
+	}
+}

@@ -1,0 +1,212 @@
+[
+	{
+		"kind": "punctuation",
+		"text": "[",
+		"start": 0,
+		"end": 1
+	},
+	{
+		"kind": "newline",
+		"text": "\n",
+		"start": 1,
+		"end": 2
+	},
+	{
+		"kind": "indent",
+		"text": "\t",
+		"start": 2,
+		"end": 3
+	},
+	{
+		"kind": "comment",
+		"text": "// leading 1",
+		"start": 3,
+		"end": 15
+	},
+	{
+		"kind": "newline",
+		"text": "\n",
+		"start": 15,
+		"end": 16
+	},
+	{
+		"kind": "indent",
+		"text": "\t",
+		"start": 16,
+		"end": 17
+	},
+	{
+		"kind": "number",
+		"text": "1",
+		"start": 17,
+		"end": 18
+	},
+	{
+		"kind": "whitespace",
+		"text": " ",
+		"start": 18,
+		"end": 19
+	},
+	{
+		"kind": "comment",
+		"text": "/* inner 1 */",
+		"start": 19,
+		"end": 32
+	},
+	{
+		"kind": "whitespace",
+		"text": " ",
+		"start": 32,
+		"end": 33
+	},
+	{
+		"kind": "punctuation",
+		"text": ",",
+		"start": 33,
+		"end": 34
+	},
+	{
+		"kind": "whitespace",
+		"text": " ",
+		"start": 34,
+		"end": 35
+	},
+	{
+		"kind": "comment",
+		"text": "// comma 1",
+		"start": 35,
+		"end": 45
+	},
+	{
+		"kind": "newline",
+		"text": "\n",
+		"start": 45,
+		"end": 46
+	},
+	{
+		"kind": "indent",
+		"text": "\t",
+		"start": 46,
+		"end": 47
+	},
+	{
+		"kind": "comment",
+		"text": "// trailing 1",
+		"start": 47,
+		"end": 60
+	},
+	{
+		"kind": "newline",
+		"text": "\n",
+		"start": 60,
+		"end": 61
+	},
+	{
+		"kind": "indent",
+		"text": "\t",
+		"start": 61,
+		"end": 62
+	},
+	{
+		"kind": "comment",
+		"text": "// leading 2",
+		"start": 62,
+		"end": 74
+	},
+	{
+		"kind": "newline",
+		"text": "\n",
+		"start": 74,
+		"end": 75
+	},
+	{
+		"kind": "indent",
+		"text": "\t",
+		"start": 75,
+		"end": 76
+	},
+	{
+		"kind": "number",
+		"text": "2",
+		"start": 76,
+		"end": 77
+	},
+	{
+		"kind": "whitespace",
+		"text": " ",
+		"start": 77,
+		"end": 78
+	},
+	{
+		"kind": "comment",
+		"text": "/* inner 2 */",
+		"start": 78,
+		"end": 91
+	},
+	{
+		"kind": "whitespace",
+		"text": " ",
+		"start": 91,
+		"end": 92
+	},
+	{
+		"kind": "punctuation",
+		"text": ",",
+		"start": 92,
+		"end": 93
+	},
+	{
+		"kind": "whitespace",
+		"text": " ",
+		"start": 93,
+		"end": 94
+	},
+	{
+		"kind": "comment",
+		"text": "// comma 2",
+		"start": 94,
+		"end": 104
+	},
+	{
+		"kind": "newline",
+		"text": "\n",
+		"start": 104,
+		"end": 105
+	},
+	{
+		"kind": "indent",
+		"text": "\t",
+		"start": 105,
+		"end": 106
+	},
+	{
+		"kind": "comment",
+		"text": "// trailing 2",
+		"start": 106,
+		"end": 119
+	},
+	{
+		"kind": "newline",
+		"text": "\n",
+		"start": 119,
+		"end": 120
+	},
+	{
+		"kind": "punctuation",
+		"text": "]",
+		"start": 120,
+		"end": 121
+	},
+	{
+		"kind": "newline",
+		"text": "\n",
+		"start": 121,
+		"end": 122
+	},
+	{
+		"kind": "eof",
+		"text": "",
+		"start": 122,
+		"end": 122
+	}
+]

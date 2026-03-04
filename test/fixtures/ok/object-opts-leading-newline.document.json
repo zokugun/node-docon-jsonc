@@ -1,0 +1,384 @@
+{
+	"dialect": "jsonc",
+	"root": {
+		"kind": "object",
+		"groups": [
+			{
+				"elements": [
+					{
+						"key": "breadcrumbs.enabled",
+						"value": {
+							"kind": "boolean",
+							"value": false,
+							"range": {
+								"start": 116,
+								"end": 121
+							}
+						},
+						"terminated": true,
+						"range": {
+							"start": 92,
+							"end": 123
+						},
+						"leading": [
+							{
+								"kind": "indent",
+								"text": "\t",
+								"range": {
+									"start": 92,
+									"end": 93
+								}
+							}
+						],
+						"separatorTrailing": [
+							{
+								"kind": "whitespace",
+								"text": " ",
+								"range": {
+									"start": 115,
+									"end": 116
+								}
+							}
+						],
+						"trailing": [
+							{
+								"kind": "newline",
+								"range": {
+									"start": 122,
+									"end": 123
+								}
+							}
+						]
+					}
+				],
+				"leading": [
+					{
+						"kind": "newline",
+						"range": {
+							"start": 71,
+							"end": 72
+						}
+					},
+					{
+						"kind": "indent",
+						"text": "\t",
+						"range": {
+							"start": 72,
+							"end": 73
+						}
+					},
+					{
+						"kind": "comment",
+						"style": "line",
+						"text": " {{{ Breadcrumbs",
+						"range": {
+							"start": 73,
+							"end": 91
+						}
+					},
+					{
+						"kind": "newline",
+						"range": {
+							"start": 91,
+							"end": 92
+						}
+					}
+				],
+				"trailing": [
+					{
+						"kind": "indent",
+						"text": "\t",
+						"range": {
+							"start": 123,
+							"end": 124
+						}
+					},
+					{
+						"kind": "comment",
+						"style": "line",
+						"text": " }}}",
+						"range": {
+							"start": 124,
+							"end": 130
+						}
+					}
+				]
+			},
+			{
+				"elements": [
+					{
+						"key": "diffEditor.ignoreTrimWhitespace",
+						"value": {
+							"kind": "boolean",
+							"value": false,
+							"range": {
+								"start": 188,
+								"end": 193
+							}
+						},
+						"terminated": true,
+						"range": {
+							"start": 152,
+							"end": 195
+						},
+						"leading": [
+							{
+								"kind": "indent",
+								"text": "\t",
+								"range": {
+									"start": 152,
+									"end": 153
+								}
+							}
+						],
+						"separatorTrailing": [
+							{
+								"kind": "whitespace",
+								"text": " ",
+								"range": {
+									"start": 187,
+									"end": 188
+								}
+							}
+						],
+						"trailing": [
+							{
+								"kind": "newline",
+								"range": {
+									"start": 194,
+									"end": 195
+								}
+							}
+						]
+					}
+				],
+				"leading": [
+					{
+						"kind": "newline",
+						"range": {
+							"start": 130,
+							"end": 131
+						}
+					},
+					{
+						"kind": "indent",
+						"text": "\t",
+						"range": {
+							"start": 131,
+							"end": 132
+						}
+					},
+					{
+						"kind": "newline",
+						"range": {
+							"start": 132,
+							"end": 133
+						}
+					},
+					{
+						"kind": "indent",
+						"text": "\t",
+						"range": {
+							"start": 133,
+							"end": 134
+						}
+					},
+					{
+						"kind": "comment",
+						"style": "line",
+						"text": " {{{ DiffEditor",
+						"range": {
+							"start": 134,
+							"end": 151
+						}
+					},
+					{
+						"kind": "newline",
+						"range": {
+							"start": 151,
+							"end": 152
+						}
+					}
+				],
+				"trailing": [
+					{
+						"kind": "indent",
+						"text": "\t",
+						"range": {
+							"start": 195,
+							"end": 196
+						}
+					},
+					{
+						"kind": "comment",
+						"style": "line",
+						"text": " }}}",
+						"range": {
+							"start": 196,
+							"end": 202
+						}
+					}
+				]
+			},
+			{
+				"elements": [
+					{
+						"key": "search.showLineNumbers",
+						"value": {
+							"kind": "boolean",
+							"value": true,
+							"range": {
+								"start": 247,
+								"end": 251
+							}
+						},
+						"terminated": true,
+						"range": {
+							"start": 220,
+							"end": 253
+						},
+						"leading": [
+							{
+								"kind": "indent",
+								"text": "\t",
+								"range": {
+									"start": 220,
+									"end": 221
+								}
+							}
+						],
+						"separatorTrailing": [
+							{
+								"kind": "whitespace",
+								"text": " ",
+								"range": {
+									"start": 246,
+									"end": 247
+								}
+							}
+						],
+						"trailing": [
+							{
+								"kind": "newline",
+								"range": {
+									"start": 252,
+									"end": 253
+								}
+							}
+						]
+					}
+				],
+				"leading": [
+					{
+						"kind": "newline",
+						"range": {
+							"start": 202,
+							"end": 203
+						}
+					},
+					{
+						"kind": "indent",
+						"text": "\t",
+						"range": {
+							"start": 203,
+							"end": 204
+						}
+					},
+					{
+						"kind": "newline",
+						"range": {
+							"start": 204,
+							"end": 205
+						}
+					},
+					{
+						"kind": "indent",
+						"text": "\t",
+						"range": {
+							"start": 205,
+							"end": 206
+						}
+					},
+					{
+						"kind": "comment",
+						"style": "line",
+						"text": " {{{ Search",
+						"range": {
+							"start": 206,
+							"end": 219
+						}
+					},
+					{
+						"kind": "newline",
+						"range": {
+							"start": 219,
+							"end": 220
+						}
+					}
+				],
+				"trailing": [
+					{
+						"kind": "indent",
+						"text": "\t",
+						"range": {
+							"start": 253,
+							"end": 254
+						}
+					},
+					{
+						"kind": "comment",
+						"style": "line",
+						"text": " }}}",
+						"range": {
+							"start": 254,
+							"end": 260
+						}
+					}
+				]
+			},
+			{
+				"elements": [],
+				"trailing": [
+					{
+						"kind": "newline",
+						"range": {
+							"start": 260,
+							"end": 261
+						}
+					}
+				]
+			}
+		],
+		"range": {
+			"start": 0,
+			"end": 263
+		},
+		"leading": [
+			{
+				"kind": "comment",
+				"style": "line",
+				"text": " Place your settings in this file to overwrite the default settings",
+				"range": {
+					"start": 0,
+					"end": 69
+				}
+			},
+			{
+				"kind": "newline",
+				"range": {
+					"start": 69,
+					"end": 70
+				}
+			}
+		],
+		"trailing": [
+			{
+				"kind": "newline",
+				"range": {
+					"start": 262,
+					"end": 263
+				}
+			}
+		]
+	}
+}

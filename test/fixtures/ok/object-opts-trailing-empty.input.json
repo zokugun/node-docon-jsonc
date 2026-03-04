@@ -1,0 +1,14 @@
+// Place your settings in this file to overwrite the default settings
+{
+	// {{{ Breadcrumbs
+	"breadcrumbs.enabled": false,
+	// }}}
+	
+	// {{{ DiffEditor
+	"diffEditor.ignoreTrimWhitespace": false,
+	// }}}
+	
+	// {{{ Search
+	"search.showLineNumbers": true,
+	// }}}
+}

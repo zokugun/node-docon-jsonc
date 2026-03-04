@@ -1,0 +1,86 @@
+[
+	{
+		"kind": "comment",
+		"text": "// header",
+		"start": 0,
+		"end": 9
+	},
+	{
+		"kind": "newline",
+		"text": "\n",
+		"start": 9,
+		"end": 10
+	},
+	{
+		"kind": "newline",
+		"text": "\n",
+		"start": 10,
+		"end": 11
+	},
+	{
+		"kind": "comment",
+		"text": "// leading",
+		"start": 11,
+		"end": 21
+	},
+	{
+		"kind": "newline",
+		"text": "\n",
+		"start": 21,
+		"end": 22
+	},
+	{
+		"kind": "indent",
+		"text": "  ",
+		"start": 22,
+		"end": 24
+	},
+	{
+		"kind": "string",
+		"text": "hello",
+		"start": 24,
+		"end": 31
+	},
+	{
+		"kind": "whitespace",
+		"text": "  ",
+		"start": 31,
+		"end": 33
+	},
+	{
+		"kind": "newline",
+		"text": "\n",
+		"start": 33,
+		"end": 34
+	},
+	{
+		"kind": "comment",
+		"text": "// trailing",
+		"start": 34,
+		"end": 45
+	},
+	{
+		"kind": "newline",
+		"text": "\n",
+		"start": 45,
+		"end": 46
+	},
+	{
+		"kind": "newline",
+		"text": "\n",
+		"start": 46,
+		"end": 47
+	},
+	{
+		"kind": "comment",
+		"text": "// footer",
+		"start": 47,
+		"end": 56
+	},
+	{
+		"kind": "eof",
+		"text": "",
+		"start": 56,
+		"end": 56
+	}
+]

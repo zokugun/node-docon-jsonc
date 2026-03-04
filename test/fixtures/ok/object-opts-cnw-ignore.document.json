@@ -1,0 +1,192 @@
+{
+	"dialect": "jsonc",
+	"root": {
+		"kind": "object",
+		"groups": [
+			{
+				"elements": [
+					{
+						"key": "a",
+						"value": {
+							"kind": "number",
+							"value": 1,
+							"raw": "1",
+							"range": {
+								"start": 30,
+								"end": 31
+							}
+						},
+						"terminated": true,
+						"range": {
+							"start": 25,
+							"end": 31
+						}
+					},
+					{
+						"key": "b",
+						"value": {
+							"kind": "array",
+							"groups": [
+								{
+									"elements": [
+										{
+											"empty": false,
+											"value": {
+												"kind": "boolean",
+												"value": true,
+												"range": {
+													"start": 41,
+													"end": 45
+												}
+											},
+											"range": {
+												"start": 41,
+												"end": 45
+											}
+										},
+										{
+											"empty": false,
+											"value": {
+												"kind": "boolean",
+												"value": false,
+												"range": {
+													"start": 47,
+													"end": 52
+												}
+											},
+											"range": {
+												"start": 47,
+												"end": 52
+											}
+										},
+										{
+											"empty": false,
+											"value": {
+												"kind": "null",
+												"value": null,
+												"range": {
+													"start": 54,
+													"end": 58
+												}
+											},
+											"range": {
+												"start": 54,
+												"end": 58
+											}
+										},
+										{
+											"empty": false,
+											"value": {
+												"kind": "undefined",
+												"value": "__JSON__UNDEFINED__",
+												"range": {
+													"start": 60,
+													"end": 69
+												}
+											},
+											"range": {
+												"start": 60,
+												"end": 69
+											}
+										},
+										{
+											"empty": false,
+											"value": {
+												"kind": "string",
+												"value": "x\\\"y",
+												"range": {
+													"start": 71,
+													"end": 79
+												}
+											},
+											"range": {
+												"start": 71,
+												"end": 79
+											}
+										},
+										{
+											"empty": false,
+											"value": {
+												"kind": "number",
+												"value": -1234,
+												"raw": "-12.34e+2",
+												"range": {
+													"start": 81,
+													"end": 90
+												}
+											},
+											"range": {
+												"start": 81,
+												"end": 90
+											}
+										},
+										{
+											"empty": true,
+											"range": {
+												"start": 91,
+												"end": 91
+											}
+										}
+									]
+								}
+							],
+							"length": 7,
+							"range": {
+								"start": 40,
+								"end": 92
+							}
+						},
+						"terminated": true,
+						"range": {
+							"start": 35,
+							"end": 92
+						}
+					},
+					{
+						"key": "c",
+						"value": {
+							"kind": "object",
+							"groups": [
+								{
+									"elements": [
+										{
+											"key": "d",
+											"value": {
+												"kind": "number",
+												"value": 0,
+												"raw": "0",
+												"range": {
+													"start": 112,
+													"end": 113
+												}
+											},
+											"terminated": true,
+											"range": {
+												"start": 107,
+												"end": 113
+											}
+										}
+									]
+								}
+							],
+							"range": {
+								"start": 101,
+								"end": 118
+							}
+						},
+						"terminated": true,
+						"range": {
+							"start": 96,
+							"end": 118
+						}
+					}
+				]
+			}
+		],
+		"range": {
+			"start": 0,
+			"end": 150
+		}
+	},
+	"trivias": false
+}

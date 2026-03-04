@@ -1,0 +1,14 @@
+[
+	{
+		"kind": "string",
+		"text": "hello",
+		"start": 0,
+		"end": 7
+	},
+	{
+		"kind": "eof",
+		"text": "",
+		"start": 7,
+		"end": 7
+	}
+]

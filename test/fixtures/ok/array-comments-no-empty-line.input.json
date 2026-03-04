@@ -1,0 +1,8 @@
+[
+	// leading 1
+	1 /* inner 1 */ , // comma 1
+	// trailing 1
+	// leading 2
+	2 /* inner 2 */ , // comma 2
+	// trailing 2
+]

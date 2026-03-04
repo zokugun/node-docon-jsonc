@@ -1,0 +1,171 @@
+{
+	"dialect": "jsonc",
+	"root": {
+		"kind": "array",
+		"groups": [
+			{
+				"elements": [
+					{
+						"empty": false,
+						"value": {
+							"kind": "object",
+							"groups": [
+								{
+									"elements": [
+										{
+											"key": "id",
+											"value": {
+												"kind": "number",
+												"value": 0,
+												"raw": "0",
+												"range": {
+													"start": 13,
+													"end": 14
+												}
+											},
+											"terminated": true,
+											"range": {
+												"start": 4,
+												"end": 16
+											},
+											"leading": [
+												{
+													"kind": "newline",
+													"range": {
+														"start": 4,
+														"end": 5
+													}
+												},
+												{
+													"kind": "indent",
+													"text": "\t\t",
+													"range": {
+														"start": 5,
+														"end": 7
+													}
+												}
+											],
+											"separatorTrailing": [
+												{
+													"kind": "whitespace",
+													"text": " ",
+													"range": {
+														"start": 12,
+														"end": 13
+													}
+												}
+											],
+											"trailing": [
+												{
+													"kind": "newline",
+													"range": {
+														"start": 15,
+														"end": 16
+													}
+												}
+											]
+										},
+										{
+											"key": "name",
+											"value": {
+												"kind": "string",
+												"value": "Delacruz Edwards",
+												"range": {
+													"start": 26,
+													"end": 44
+												}
+											},
+											"terminated": false,
+											"range": {
+												"start": 16,
+												"end": 44
+											},
+											"leading": [
+												{
+													"kind": "indent",
+													"text": "\t\t",
+													"range": {
+														"start": 16,
+														"end": 18
+													}
+												}
+											],
+											"separatorTrailing": [
+												{
+													"kind": "whitespace",
+													"text": " ",
+													"range": {
+														"start": 25,
+														"end": 26
+													}
+												}
+											],
+											"trailing": [
+												{
+													"kind": "newline",
+													"range": {
+														"start": 44,
+														"end": 45
+													}
+												}
+											]
+										}
+									],
+									"trailing": [
+										{
+											"kind": "indent",
+											"text": "\t",
+											"range": {
+												"start": 45,
+												"end": 46
+											}
+										}
+									]
+								}
+							],
+							"range": {
+								"start": 3,
+								"end": 47
+							}
+						},
+						"range": {
+							"start": 1,
+							"end": 47
+						},
+						"leading": [
+							{
+								"kind": "newline",
+								"range": {
+									"start": 1,
+									"end": 2
+								}
+							},
+							{
+								"kind": "indent",
+								"text": "\t",
+								"range": {
+									"start": 2,
+									"end": 3
+								}
+							}
+						],
+						"separator": [
+							{
+								"kind": "newline",
+								"range": {
+									"start": 47,
+									"end": 48
+								}
+							}
+						]
+					}
+				]
+			}
+		],
+		"length": 1,
+		"range": {
+			"start": 0,
+			"end": 49
+		}
+	}
+}

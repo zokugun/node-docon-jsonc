@@ -1,0 +1,27 @@
+{
+	"dialect": "jsonc",
+	"root": {
+		"kind": "string",
+		"value": "hello",
+		"range": {
+			"start": 2,
+			"end": 9
+		}
+	},
+	"leading": [
+		{
+			"kind": "newline",
+			"range": {
+				"start": 0,
+				"end": 1
+			}
+		},
+		{
+			"kind": "newline",
+			"range": {
+				"start": 1,
+				"end": 2
+			}
+		}
+	]
+}

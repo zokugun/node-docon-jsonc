@@ -1,0 +1,65 @@
+{
+	"dialect": "jsonc",
+	"root": {
+		"kind": "array",
+		"groups": [
+			{
+				"elements": [
+					{
+						"empty": false,
+						"value": {
+							"kind": "number",
+							"value": 1,
+							"raw": "1",
+							"range": {
+								"start": 1,
+								"end": 2
+							}
+						},
+						"range": {
+							"start": 1,
+							"end": 2
+						}
+					},
+					{
+						"empty": false,
+						"value": {
+							"kind": "number",
+							"value": 2,
+							"raw": "2",
+							"range": {
+								"start": 3,
+								"end": 4
+							}
+						},
+						"range": {
+							"start": 3,
+							"end": 4
+						}
+					},
+					{
+						"empty": true,
+						"range": {
+							"start": 5,
+							"end": 5
+						}
+					}
+				]
+			}
+		],
+		"length": 3,
+		"range": {
+			"start": 0,
+			"end": 7
+		},
+		"trailing": [
+			{
+				"kind": "newline",
+				"range": {
+					"start": 6,
+					"end": 7
+				}
+			}
+		]
+	}
+}

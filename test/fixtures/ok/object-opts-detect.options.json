@@ -1,0 +1,8 @@
+{
+	"parser": {
+		"detectIndentAndNewline": true
+	},
+	"printer": {
+		"indent": "tab"
+	}
+}

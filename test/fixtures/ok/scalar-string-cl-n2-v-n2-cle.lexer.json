@@ -1,0 +1,50 @@
+[
+	{
+		"kind": "comment",
+		"text": "// leading",
+		"start": 0,
+		"end": 10
+	},
+	{
+		"kind": "newline",
+		"text": "\n",
+		"start": 10,
+		"end": 11
+	},
+	{
+		"kind": "newline",
+		"text": "\n",
+		"start": 11,
+		"end": 12
+	},
+	{
+		"kind": "string",
+		"text": "hello",
+		"start": 12,
+		"end": 19
+	},
+	{
+		"kind": "newline",
+		"text": "\n",
+		"start": 19,
+		"end": 20
+	},
+	{
+		"kind": "newline",
+		"text": "\n",
+		"start": 20,
+		"end": 21
+	},
+	{
+		"kind": "comment",
+		"text": "// trailing",
+		"start": 21,
+		"end": 32
+	},
+	{
+		"kind": "eof",
+		"text": "",
+		"start": 32,
+		"end": 32
+	}
+]
